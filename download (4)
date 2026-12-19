@@ -1,0 +1,77 @@
+# ==============================================================================
+# .gitignore — MP7b-Seguridad-WiFi-Grupo2
+# Excluye credenciales, material criptografico sensible, logs sin sanitizar y
+# configuraciones operativas de ataque.
+# ==============================================================================
+
+# Claves privadas, almacenes PKCS#12 y certificados locales
+*.key
+*.pem
+*.crt
+*.cer
+*.der
+*.csr
+*.p12
+*.pfx
+*.jks
+*.srl
+certs/
+pki/
+telefono/
+
+# Secretos RADIUS, usuarios reales y variables de entorno
+.env
+.env.*
+*secret*
+*password*
+*passwd*
+*credencial*
+configs/freeradius/clients.conf
+configs/freeradius/authorize
+configs/freeradius/eap
+authorize
+clients.conf
+
+# Material de evaluacion offline, hashes y diccionarios
+*.hash
+*.hccapx
+*.hc22000
+*.pot
+*.potfile
+wordlist*.txt
+*netntlm*
+
+# Configuraciones y logs operativos de captura de credenciales (no publicar)
+*wpe*
+*eviltwin*
+hostapd-wpe.log
+hostapd-wpe.conf
+
+# Capturas crudas de red/Wi-Fi y bases de datos de Kismet sin sanitizar
+*.pcap
+*.pcapng
+*.cap
+*.kismet
+*.kismet-journal
+*.netxml
+
+# Archivos temporales de compilacion LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+docs/informe/*.log
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
